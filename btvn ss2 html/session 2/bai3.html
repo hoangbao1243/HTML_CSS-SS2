@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng Thông Tin Cá Nhân</title>
+    <style>
+        table {
+            border-collapse: collapse; /* Để các đường viền không bị tách rời */
+            width: 300px;
+            font-family: Arial, sans-serif;
+            text-align: left;
+        }
+        th, td {
+            border: 2px solid black; /* Độ dày của đường kẻ */
+            padding: 10px;
+            font-size: 20px;
+        }
+        .header {
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <th colspan="2" class="header">Thông Tin Cá Nhân</th>
+        </tr>
+        
+        <tr>
+            <td>Họ Tên</td>
+            <td>Nguyễn A</td>
+        </tr>
+        
+        <tr>
+            <td rowspan="2">Địa Chỉ</td>
+            <td>Hà Nội</td>
+        </tr>
+        <tr>
+            <td>Hồ Chí Minh</td>
+        </tr>
+    </table>
+
+</body>
+</html>

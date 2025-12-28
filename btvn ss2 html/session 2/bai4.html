@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng Danh Sách Người Dùng</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Gộp các đường viền lại thành một */
+            font-family: Arial, sans-serif;
+        }
+        
+        th, td {
+            border: 1px solid black; /* Tạo đường kẻ cho các ô */
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: bold;
+            text-align: center; /* Căn giữa tiêu đề cột */
+        }
+
+        /* Tùy chỉnh độ rộng cột nếu cần */
+        .col-stt { width: 50px; text-align: center; }
+        .col-age { width: 50px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th class="col-stt">STT</th>
+                <th>NAME</th>
+                <th class="col-age">AGE</th>
+                <th>EMAIL</th>
+                <th>STATUS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="col-stt">1</td>
+                <td>Nguyễn Văn A</td>
+                <td class="col-age">18</td>
+                <td>NguyenVanA@gmail.com</td>
+                <td>Hoạt động</td>
+            </tr>
+            <tr>
+                <td class="col-stt">2</td>
+                <td>Trần Văn B</td>
+                <td class="col-age">23</td>
+                <td>TranVanB@gmail.com</td>
+                <td>Hoạt động</td>
+            </tr>
+            <tr>
+                <td class="col-stt">3</td>
+                <td>Phạm Thị C</td>
+                <td class="col-age">19</td>
+                <td>PhamThiC@gmail.com</td>
+                <td>Hoạt động</td>
+            </tr>
+            <tr>
+                <td class="col-stt">4</td>
+                <td>Phan Văn D</td>
+                <td class="col-age">20</td>
+                <td>PhanVanD@gmail.com</td>
+                <td>Không hoạt động</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
